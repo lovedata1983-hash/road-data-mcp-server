@@ -1,0 +1,508 @@
+[
+  {
+    "tool": "find_address",
+    "arguments": {
+      "address": "100 W 1st St, Los Angeles, CA 90012"
+    },
+    "result": {
+      "matches": [
+        {
+          "address": "100 W 1ST ST, LOS ANGELES, CA, 90012",
+          "latitude": 34.05222,
+          "longitude": -118.243473,
+          "state": "CA",
+          "direction_differs": false
+        }
+      ],
+      "source": "US Census Bureau geocoder"
+    }
+  },
+  {
+    "tool": "traffic_counts_near",
+    "arguments": {
+      "latitude": 34.05222,
+      "longitude": -118.243473,
+      "state": "CA"
+    },
+    "result": {
+      "roads": [
+        {
+          "route_id": "LA_BVHS_W 3RD ST_P",
+          "route_name": null,
+          "road_class": "minor arterial",
+          "direction": "one-way",
+          "through_lanes": 2,
+          "speed_limit_mph": null,
+          "aadt": 34398,
+          "distance_miles": 0.229
+        },
+        {
+          "route_id": "LA_LA_W TEMPLE ST_P",
+          "route_name": null,
+          "road_class": "principal arterial",
+          "direction": "two-way",
+          "through_lanes": 4,
+          "speed_limit_mph": null,
+          "aadt": 26880,
+          "distance_miles": 0.165
+        },
+        {
+          "route_id": "LA_LA_E TEMPLE ST_P",
+          "route_name": null,
+          "road_class": "principal arterial",
+          "direction": "two-way",
+          "through_lanes": 4,
+          "speed_limit_mph": null,
+          "aadt": 26614,
+          "distance_miles": 0.164
+        },
+        {
+          "route_id": "LA_CO_S SAN PEDRO ST_P",
+          "route_name": null,
+          "road_class": "principal arterial",
+          "direction": "two-way",
+          "through_lanes": 4,
+          "speed_limit_mph": null,
+          "aadt": 22920,
+          "distance_miles": 0.195
+        },
+        {
+          "route_id": "LA_CRSN_S BROADWAY_P",
+          "route_name": null,
+          "road_class": "minor arterial",
+          "direction": "two-way",
+          "through_lanes": 4,
+          "speed_limit_mph": null,
+          "aadt": 22907,
+          "distance_miles": 0.152
+        },
+        {
+          "route_id": "LA_LA_S LOS ANGELES ST_P",
+          "route_name": null,
+          "road_class": "principal arterial",
+          "direction": "two-way",
+          "through_lanes": 4,
+          "speed_limit_mph": null,
+          "aadt": 22340,
+          "distance_miles": 0.079
+        },
+        {
+          "route_id": "LA_LA_N LOS ANGELES ST_P",
+          "route_name": null,
+          "road_class": "principal arterial",
+          "direction": "two-way",
+          "through_lanes": 4,
+          "speed_limit_mph": null,
+          "aadt": 19855,
+          "distance_miles": 0.079
+        },
+        {
+          "route_id": "LA_LA_S SPRING ST_P",
+          "route_name": null,
+          "road_class": "principal arterial",
+          "direction": "one-way",
+          "through_lanes": 2,
+          "speed_limit_mph": null,
+          "aadt": 19253,
+          "distance_miles": 0.123
+        },
+        {
+          "route_id": "LA_LA_S SPRING ST_P",
+          "route_name": null,
+          "road_class": "minor arterial",
+          "direction": "one-way",
+          "through_lanes": 2,
+          "speed_limit_mph": null,
+          "aadt": 18734,
+          "distance_miles": 0.127
+        },
+        {
+          "route_id": "LA_CRSN_S MAIN ST_P",
+          "route_name": null,
+          "road_class": "minor arterial",
+          "direction": "two-way",
+          "through_lanes": 4,
+          "speed_limit_mph": null,
+          "aadt": 18707,
+          "distance_miles": 0.004
+        }
+      ],
+      "roads_found": 23,
+      "source": "FHWA Highway Performance Monitoring System (HPMS) 2024, as reported by the state",
+      "limits": [
+        "AADT on a two-way road covers both directions together.",
+        "Most local streets are not in HPMS: a road missing here is not a road without traffic.",
+        "Only roads in the state asked for: near a state line, ask for the other state too.",
+        "Many values are estimated from short counts or carried over from earlier years.",
+        "AADT says nothing about the hour or the day of the week."
+      ]
+    }
+  },
+  {
+    "tool": "fatal_crashes_near",
+    "arguments": {
+      "latitude": 34.05222,
+      "longitude": -118.243473
+    },
+    "result": {
+      "crashes": 43,
+      "deaths": 43,
+      "crashes_by_year": {
+        "2020": 10,
+        "2021": 9,
+        "2022": 17,
+        "2023": 3,
+        "2024": 4
+      },
+      "share_between_10pm_and_5am": 0.628,
+      "latest_crashes": [
+        {
+          "year": 2024,
+          "month": 11,
+          "hour": 4,
+          "deaths": 1,
+          "road": "I-110",
+          "distance_miles": 0.76
+        },
+        {
+          "year": 2024,
+          "month": 11,
+          "hour": 0,
+          "deaths": 1,
+          "road": "BROADWAY",
+          "distance_miles": 0.48
+        },
+        {
+          "year": 2024,
+          "month": 5,
+          "hour": 23,
+          "deaths": 1,
+          "road": "US-101",
+          "distance_miles": 0.3
+        },
+        {
+          "year": 2024,
+          "month": 3,
+          "hour": 2,
+          "deaths": 1,
+          "road": "ARCADIA ST",
+          "distance_miles": 0.35
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "hour": 2,
+          "deaths": 1,
+          "road": "TEMPLE ST",
+          "distance_miles": 0.71
+        },
+        {
+          "year": 2023,
+          "month": 10,
+          "hour": 21,
+          "deaths": 1,
+          "road": "5TH ST",
+          "distance_miles": 0.5
+        },
+        {
+          "year": 2023,
+          "month": 7,
+          "hour": 4,
+          "deaths": 1,
+          "road": "US-101 SANTA ANA FWY",
+          "distance_miles": 0.3
+        },
+        {
+          "year": 2022,
+          "month": 12,
+          "hour": 0,
+          "deaths": 1,
+          "road": "I-110",
+          "distance_miles": 0.77
+        },
+        {
+          "year": 2022,
+          "month": 11,
+          "hour": 3,
+          "deaths": 1,
+          "road": "US-101",
+          "distance_miles": 0.43
+        },
+        {
+          "year": 2022,
+          "month": 10,
+          "hour": 2,
+          "deaths": 1,
+          "road": "US-101",
+          "distance_miles": 0.3
+        },
+        {
+          "year": 2022,
+          "month": 8,
+          "hour": 23,
+          "deaths": 1,
+          "road": "I-110 RAMP",
+          "distance_miles": 0.71
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "hour": 3,
+          "deaths": 1,
+          "road": "US-101 SANTA ANA FWY",
+          "distance_miles": 0.29
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "hour": 2,
+          "deaths": 1,
+          "road": "I-110",
+          "distance_miles": 0.73
+        },
+        {
+          "year": 2022,
+          "month": 7,
+          "hour": 3,
+          "deaths": 1,
+          "road": "US-101",
+          "distance_miles": 0.56
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "hour": 16,
+          "deaths": 1,
+          "road": "VIGNES ST",
+          "distance_miles": 0.79
+        },
+        {
+          "year": 2022,
+          "month": 6,
+          "hour": 11,
+          "deaths": 1,
+          "road": "FIGUEROA ST",
+          "distance_miles": 0.64
+        },
+        {
+          "year": 2022,
+          "month": 5,
+          "hour": 21,
+          "deaths": 1,
+          "road": "FIGUEROA ST",
+          "distance_miles": 0.68
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "hour": 22,
+          "deaths": 1,
+          "road": "I-110  HARBOR FREEWAY",
+          "distance_miles": 0.81
+        },
+        {
+          "year": 2022,
+          "month": 4,
+          "hour": 3,
+          "deaths": 1,
+          "road": "US-101",
+          "distance_miles": 0.37
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "hour": 2,
+          "deaths": 1,
+          "road": "SR-110 ARROYO SECO FWY",
+          "distance_miles": 0.91
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "hour": 2,
+          "deaths": 1,
+          "road": "6TH ST",
+          "distance_miles": 0.86
+        },
+        {
+          "year": 2022,
+          "month": 2,
+          "hour": 20,
+          "deaths": 1,
+          "road": "ALAMEDA ST",
+          "distance_miles": 0.9
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "hour": 13,
+          "deaths": 1,
+          "road": "ALAMEDA ST",
+          "distance_miles": 0.55
+        },
+        {
+          "year": 2022,
+          "month": 1,
+          "hour": 2,
+          "deaths": 1,
+          "road": "US-101 SANTA ANA FREEWAY",
+          "distance_miles": 0.46
+        },
+        {
+          "year": 2021,
+          "month": 10,
+          "hour": 19,
+          "deaths": 1,
+          "road": "SR-110",
+          "distance_miles": 0.84
+        }
+      ],
+      "source": "NHTSA Fatality Analysis Reporting System (FARS) 2020 to 2024",
+      "limits": [
+        "Fatal crashes only: injury and damage-only crashes are not in FARS. NHTSA can still revise the latest year.",
+        "A count without traffic volume does not show how dangerous a road is: use fatal_crash_rate_near."
+      ]
+    }
+  },
+  {
+    "tool": "fatal_crash_rate_near",
+    "arguments": {
+      "latitude": 34.05222,
+      "longitude": -118.243473,
+      "state": "CA"
+    },
+    "result": {
+      "fatal_crashes": 125,
+      "years": 5,
+      "vehicle_miles_per_day": 5824222,
+      "rate_per_100_million_vehicle_miles": 1.18,
+      "interval_95": [
+        0.98,
+        1.4
+      ],
+      "source": "NHTSA Fatality Analysis Reporting System (FARS) 2020 to 2024; FHWA Highway Performance Monitoring System (HPMS) 2024, as reported by the state",
+      "limits": [
+        "The rate covers the circle, not one road. Crashes on local streets count, while most local traffic is missing from HPMS, so the rate is too high where local streets carry much traffic.",
+        "Traffic is the 2024 level for every year.",
+        "This describes the past. It is not a forecast or a premium."
+      ]
+    }
+  },
+  {
+    "tool": "commuting_flows_near",
+    "arguments": {
+      "latitude": 34.05222,
+      "longitude": -118.243473,
+      "state": "CA"
+    },
+    "result": {
+      "workers": 260575,
+      "median_miles_straight_line": 13.4,
+      "share_by_distance": {
+        "0 to 5 miles": 0.132,
+        "5 to 10 miles": 0.225,
+        "10 to 25 miles": 0.398,
+        "25 to 50 miles": 0.155,
+        "over 50 miles": 0.09
+      },
+      "top_counties": {
+        "Los Angeles County, CA": 206227,
+        "Orange County, CA": 15522,
+        "San Bernardino County, CA": 11704,
+        "Riverside County, CA": 6695,
+        "Ventura County, CA": 4662,
+        "San Diego County, CA": 4190,
+        "another state": 1614,
+        "San Francisco County, CA": 1319
+      },
+      "source": "US Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8) 2024, primary jobs",
+      "limits": [
+        "Each worker counts once, at the primary job held at the start of the second quarter. These are home and work places, not trips.",
+        "No time of day, no shopping, school or through traffic. Jobs outside unemployment insurance, such as most self-employment, are missing; federal jobs are included.",
+        "LODES is a partially synthetic dataset: trust sums over many blocks, not single blocks.",
+        "Flows over 50 miles may not be daily commutes: the job can be registered at another office than the one the worker goes to."
+      ]
+    }
+  },
+  {
+    "tool": "commuting_flows_near",
+    "arguments": {
+      "latitude": 34.05222,
+      "longitude": -118.243473,
+      "state": "CA",
+      "direction": "from"
+    },
+    "result": {
+      "workers": 20144,
+      "median_miles_straight_line": 8.9,
+      "share_by_distance": {
+        "0 to 5 miles": 0.314,
+        "5 to 10 miles": 0.249,
+        "10 to 25 miles": 0.266,
+        "25 to 50 miles": 0.075,
+        "over 50 miles": 0.096
+      },
+      "top_counties": {
+        "Los Angeles County, CA": 16670,
+        "Orange County, CA": 1086,
+        "San Bernardino County, CA": 395,
+        "San Diego County, CA": 382,
+        "San Francisco County, CA": 339,
+        "Riverside County, CA": 287,
+        "Ventura County, CA": 174,
+        "Santa Clara County, CA": 155
+      },
+      "source": "US Census Bureau, LEHD Origin-Destination Employment Statistics (LODES 8) 2024, primary jobs",
+      "limits": [
+        "Each worker counts once, at the primary job held at the start of the second quarter. These are home and work places, not trips.",
+        "No time of day, no shopping, school or through traffic. Jobs outside unemployment insurance, such as most self-employment, are missing; federal jobs are included.",
+        "LODES is a partially synthetic dataset: trust sums over many blocks, not single blocks.",
+        "Flows over 50 miles may not be daily commutes: the job can be registered at another office than the one the worker goes to.",
+        "People who live here and work in another state are missing."
+      ]
+    }
+  },
+  {
+    "tool": "data_sources",
+    "arguments": {},
+    "result": {
+      "public": [
+        {
+          "name": "HPMS",
+          "owner": "Federal Highway Administration",
+          "holds": "Average daily traffic, lanes and speed limits per road section, one file per state and year",
+          "lacks": "Most local streets, hours, measured speeds"
+        },
+        {
+          "name": "FARS",
+          "owner": "National Highway Traffic Safety Administration",
+          "holds": "Every fatal crash on US public roads with place, date and hour",
+          "lacks": "Injury and damage-only crashes"
+        },
+        {
+          "name": "LODES",
+          "owner": "US Census Bureau",
+          "holds": "Workers per pair of home and work census blocks, one file per state and year",
+          "lacks": "Trips, time of day, reasons other than work. Alaska and Michigan have no flows for 2022 to 2024"
+        }
+      ],
+      "live_or_hourly": [
+        {
+          "name": "TomTom MCP Server",
+          "holds": "Live traffic, incidents, routing and place search. Needs a TomTom API key",
+          "url": "https://github.com/tomtom-international/tomtom-maps-mcp"
+        },
+        {
+          "name": "TomTom Traffic Stats and Traffic Volumes samples on Databricks Marketplace",
+          "holds": "Hourly speeds and modeled vehicle volumes per road segment for sample areas such as Los Angeles, free",
+          "url": "https://github.com/tomtom-international/tomtom-data-examples"
+        },
+        {
+          "name": "State and city count programs",
+          "holds": "Hourly counts at fixed stations, different per state",
+          "url": null
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "road-data-mcp"
+version = "0.1.0"
+description = "MCP server with US public road data as tools for AI agents: traffic counts (HPMS), fatal crashes (FARS) and commuting flows (LODES)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "lovedata83" }]
+keywords = ["MCP", "AADT", "traffic counts", "FARS", "LODES", "road data", "AI agents"]
+dependencies = ["duckdb>=1.1", "mcp>=2.3,<3", "pandas>=2.2", "pyarrow>=15", "requests>=2.31", "shapely>=2.0"]
+
+[project.scripts]
+road-data-mcp = "road_data_mcp.server:main"
+
+[project.urls]
+Repository = "https://github.com/lovedata1983-hash/road-data-mcp-server"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/road_data_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 200
+indent-width = 2
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
