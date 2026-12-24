@@ -108,3 +108,5 @@ It uses the official MCP Python SDK 2.x over stdio. The code is under the Apache
 - [LODES, commuting flows from the US Census Bureau](https://lehd.ces.census.gov/data/)
 - [TomTom Maps MCP server documentation](https://docs.tomtom.com/tomtom-maps-mcp/documentation/overview?utm_source=github&utm_medium=referral&utm_content=road-data-mcp-server)
 - [maps-mcp-agent-templates: starter agents with maps tools](https://github.com/lovedata1983-hash/maps-mcp-agent-templates)
+- [traffic-data-schemas: keys, joins and known traps of 13 road and traffic tables](https://github.com/lovedata1983-hash/traffic-data-schemas)
+- [traffic-text-to-sql-benchmark: 32 questions with checked SQL on road and traffic tables](https://github.com/lovedata1983-hash/traffic-text-to-sql-benchmark)
